@@ -159,6 +159,26 @@ h1,h2,h3,p,ul,ol,dl,figure{margin:0}
 .sheet img{max-width:100%;max-height:100%;object-fit:contain}
 .cap{font-size:13.5px;color:var(--steel);padding-top:8px;line-height:1.4}
 
+/* 3D models */
+.viewer{position:relative;height:var(--h,440px);overflow:hidden;background-color:#fff;background-image:linear-gradient(var(--ground) 1px,transparent 1px),linear-gradient(90deg,var(--ground) 1px,transparent 1px);background-size:32px 32px;transition:background-color .3s}
+.viewer canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y;opacity:0}
+.viewer canvas:active{cursor:grabbing}
+.viewer canvas:focus-visible{outline-offset:-3px}
+.viewer.ready canvas{opacity:1}
+.viewer-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.viewer.ready .viewer-poster{visibility:hidden}
+.viewer-status,.viewer-hint{position:absolute;left:14px;font-size:13.5px;color:var(--steel);pointer-events:none}
+.viewer-status{top:12px}
+.viewer-hint{bottom:12px;visibility:hidden}
+.viewer.ready .viewer-hint{visibility:visible}
+.viewer-btns{position:absolute;right:12px;bottom:12px;display:flex;gap:8px;visibility:hidden}
+.viewer.ready .viewer-btns{visibility:visible}
+.viewer-btns button{min-height:44px;padding:0 16px;border:2px solid var(--ink);border-radius:2px;background:var(--ground);color:var(--ink);font:600 15px/1 "Archivo",system-ui,sans-serif;cursor:pointer}
+.viewer-btns button:hover{border-color:var(--maroon);color:var(--maroon)}
+.viewer-btns button[aria-pressed="true"]{background:var(--maroon);border-color:var(--maroon);color:#fff}
+.viewer.xray{background-color:var(--ink);background-image:linear-gradient(#262c36 1px,transparent 1px),linear-gradient(90deg,#262c36 1px,transparent 1px)}
+.viewer.xray .viewer-hint{color:#B7BFC9}
+
 /* Payload category links */
 .cats{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:clamp(56px,7vw,96px)}
 .cat{flex:1 1 380px;min-width:0;display:flex;gap:18px;text-decoration:none;background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--ink)}
@@ -212,6 +232,7 @@ h1,h2,h3,p,ul,ol,dl,figure{margin:0}
   .hero-bird img{width:44%}
   .media,.sheet,.tile-img{height:auto;aspect-ratio:var(--ar,4/3)}
   .media.tall{--ar:3/4}
+  .viewer{height:auto;aspect-ratio:1/.9}
   .cat{flex-direction:column;gap:0}
   .cat-img{flex-basis:auto;height:160px}
   .cat-text{padding:16px}

@@ -8,6 +8,7 @@
 <link rel="icon" href="img/hokiebird.webp">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
+<script type="importmap">{"imports":{"three":"./js/three/three.module.min.js"}}</script>
 </head>
 <body>
 
@@ -46,6 +47,22 @@
 </div>
 
 <main class="wrap body">
+  <div class="row" style="margin-bottom:clamp(40px,5vw,64px)">
+    <figure style="flex:1 1 100%">
+      <div class="viewer" data-model="sr27" style="--h:clamp(380px,46vw,580px)">
+        <img class="viewer-poster" src="img/3d-sr27.webp" alt="" loading="lazy">
+        <canvas role="img" tabindex="0" aria-label="3D model of the SR-27 Blacksbird tilt-rotor. Arrow keys turn it."></canvas>
+        <span class="viewer-status" role="status"></span>
+        <span class="viewer-hint" aria-hidden="true">Drag to turn</span>
+        <div class="viewer-btns">
+          <button type="button" data-act="tilt" aria-pressed="false">Tilt rotors</button>
+          <button type="button" data-act="xray" aria-pressed="false">X-ray</button>
+        </div>
+      </div>
+      <figcaption class="cap">SR-27 Blacksbird, from the team's CAD</figcaption>
+    </figure>
+  </div>
+
   <div class="split" style="margin-bottom:clamp(40px,5vw,64px)">
     <div>
       <h2 class="h-sub" style="margin-bottom:10px">My part</h2>
@@ -101,6 +118,7 @@
 </footer>
 
 <script src="js/site.js"></script>
+<script type="module" src="js/models.js"></script>
 <script data-goatcounter="https://mikemeehan.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

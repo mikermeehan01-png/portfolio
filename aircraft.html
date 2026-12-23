@@ -8,6 +8,7 @@
 <link rel="icon" href="img/hokiebird.webp">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
+<script type="importmap">{"imports":{"three":"./js/three/three.module.min.js"}}</script>
 </head>
 <body>
 
@@ -46,6 +47,17 @@
             <li>Work with the admin team on competition strategy and sponsor outreach</li>
           </ul>
         </div>
+        <div class="row" style="margin:28px 0 0">
+          <figure style="flex:1 1 100%">
+            <div class="viewer" data-model="y6" style="--h:440px">
+              <img class="viewer-poster" src="img/3d-y6.webp" alt="" loading="lazy">
+              <canvas role="img" tabindex="0" aria-label="3D model of the Y6 tricopter. Arrow keys turn it."></canvas>
+              <span class="viewer-status" role="status"></span>
+              <span class="viewer-hint" aria-hidden="true">Drag to turn</span>
+            </div>
+            <figcaption class="cap">Y6 tricopter concept, design in progress</figcaption>
+          </figure>
+        </div>
         <!-- Add a trade study figure or concept CAD here once the configuration is picked:
         <figure style="margin-top:28px">
           <div class="sheet" style="--h:440px"><img src="img/multirotor-concept.jpg" alt="" loading="lazy"></div>
@@ -74,6 +86,17 @@
       </ul>
     </div>
     <div class="row">
+      <figure style="flex:1 1 100%">
+        <div class="viewer" data-model="condor" style="--h:440px">
+          <img class="viewer-poster" src="img/3d-condor.webp" alt="" loading="lazy">
+          <canvas role="img" tabindex="0" aria-label="3D model of Condor. Arrow keys turn it."></canvas>
+          <span class="viewer-status" role="status"></span>
+          <span class="viewer-hint" aria-hidden="true">Drag to turn</span>
+        </div>
+        <figcaption class="cap">Condor in 3D, from the team's CAD</figcaption>
+      </figure>
+    </div>
+    <div class="row">
       <figure style="flex:3 1 520px">
         <div class="media" style="--h:440px"><img src="img/condor-0580.jpg" alt="Condor quadcopter sitting on dry grass, seen from above" loading="lazy"></div>
         <figcaption class="cap">Testing new 17" props</figcaption>
@@ -98,6 +121,17 @@
         <li>Integrated the payload systems</li>
         <li>Supported the flight test campaign, from preflight checks to diagnosing vibration issues</li>
       </ul>
+    </div>
+    <div class="row">
+      <figure style="flex:1 1 100%">
+        <div class="viewer" data-model="graygoose" style="--h:440px">
+          <img class="viewer-poster" src="img/3d-graygoose.webp" alt="" loading="lazy">
+          <canvas role="img" tabindex="0" aria-label="3D model of Gray Goose. Arrow keys turn it."></canvas>
+          <span class="viewer-status" role="status"></span>
+          <span class="viewer-hint" aria-hidden="true">Drag to turn</span>
+        </div>
+        <figcaption class="cap">Gray Goose in 3D, from the team's CAD</figcaption>
+      </figure>
     </div>
     <div class="row">
       <figure style="flex:1 1 100%">
@@ -132,6 +166,7 @@
 </footer>
 
 <script src="js/site.js"></script>
+<script type="module" src="js/models.js"></script>
 <script data-goatcounter="https://mikemeehan.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
