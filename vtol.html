@@ -8,27 +8,32 @@
 <link rel="icon" href="img/hokiebird.webp">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add("js")</script>
 <script type="importmap">{"imports":{"three":"./js/three/three.module.min.js"}}</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Mike Meehan</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><i aria-hidden="true"></i>Menu</button>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="payload.html">Payload systems</a>
+      <a href="aircraft.html">Aircraft</a>
+      <a href="vtol.html" aria-current="page">Tilt-rotor VTOL</a>
+      <a href="psa.html">PSA UAS</a>
+      <a href="other-projects.html">Other projects</a>
+    </nav>
+  </div>
+</header>
 
 <div class="blueprint">
   <div class="wrap">
-    <header class="site-header">
-      <a class="brand" href="index.html">Mike Meehan: Engineering Portfolio</a>
-      <nav class="nav" aria-label="Primary">
-        <a href="index.html">Home</a>
-        <a href="payload.html">Payload systems</a>
-        <a href="aircraft.html">Aircraft</a>
-        <a href="vtol.html" aria-current="page">Tilt-rotor VTOL</a>
-        <a href="psa.html">PSA UAS</a>
-        <a href="other-projects.html">Other projects</a>
-      </nav>
-    </header>
     <div class="page-head">
       <div style="display:flex;flex-wrap:wrap;gap:24px clamp(24px,4vw,56px);align-items:center;margin-bottom:32px">
         <div style="flex:1 1 440px;min-width:0">
-          <h1 class="page-title" style="margin-bottom:20px;font-size:clamp(40px,4.8vw,68px)">Search-and-rescue tilt-rotor VTOL</h1>
+          <h1 class="page-title" style="margin-bottom:20px;font-size:clamp(40px,4.8vw,68px)">Search-and-rescue <span style="white-space:nowrap">tilt-rotor</span> VTOL</h1>
           <p class="page-intro" style="margin-bottom:0">A hybrid VTOL system built for rapid response in search and rescue: vertical takeoff from tight spaces, then fixed-wing range to reach the search area fast.</p>
         </div>
         <figure style="flex:1 1 460px;min-width:0;max-width:640px">
@@ -46,7 +51,7 @@
   </div>
 </div>
 
-<main class="wrap body">
+<main id="main" class="wrap body">
   <div class="row" style="margin-bottom:clamp(40px,5vw,64px)">
     <figure style="flex:1 1 100%">
       <div class="viewer" data-model="sr27" style="--h:clamp(380px,46vw,580px)">

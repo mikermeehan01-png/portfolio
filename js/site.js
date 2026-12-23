@@ -1,17 +1,43 @@
 (function () {
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  // Phone menu.
+  var menuBtn = document.querySelector('.menu-btn');
+  var nav = document.getElementById('nav');
+  if (menuBtn && nav) {
+    var setMenu = function (open) { nav.classList.toggle('open', open); menuBtn.setAttribute('aria-expanded', open); };
+    menuBtn.addEventListener('click', function () { setMenu(!nav.classList.contains('open')); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
+    });
+    document.addEventListener('click', function (e) { if (!e.target.closest('.site-header')) setMenu(false); });
+  }
+
+  // Clips play while on screen, and each has its own pause button.
+  var PAUSE = '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2h4v14H4zM10 2h4v14h-4z"/></svg>';
+  var PLAY = '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2l12 7-12 7z"/></svg>';
   document.querySelectorAll('video[autoplay]').forEach(function (v) {
+    var stopped = reduce, visible = true;
     v.muted = true;
-    if (reduce) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; return; }
+    v.removeAttribute('autoplay');
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'play';
+    var update = function () {
+      if (visible && !stopped) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+      else v.pause();
+      btn.innerHTML = stopped ? PLAY : PAUSE;
+      btn.setAttribute('aria-label', stopped ? 'Play video' : 'Pause video');
+    };
+    btn.addEventListener('click', function () { stopped = !stopped; update(); });
+    v.parentNode.appendChild(btn);
     if ('IntersectionObserver' in window) {
       new IntersectionObserver(function (entries) {
-        entries.forEach(function (e) {
-          if (e.isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
-          else v.pause();
-        });
+        visible = entries[entries.length - 1].isIntersecting;
+        update();
       }, { threshold: 0.15 }).observe(v);
     }
+    update();
   });
 
   // Resume buttons only show once resume.pdf is in the site folder.

@@ -8,26 +8,37 @@
 <link rel="icon" href="img/hokiebird.webp">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add("js")</script>
 <script type="importmap">{"imports":{"three":"./js/three/three.module.min.js"}}</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Mike Meehan</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><i aria-hidden="true"></i>Menu</button>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="payload.html">Payload systems</a>
+      <a href="aircraft.html" aria-current="page">Aircraft</a>
+      <a href="vtol.html">Tilt-rotor VTOL</a>
+      <a href="psa.html">PSA UAS</a>
+      <a href="other-projects.html">Other projects</a>
+    </nav>
+  </div>
+</header>
 
 <div class="blueprint">
   <div class="wrap">
-    <header class="site-header">
-      <a class="brand" href="index.html">Mike Meehan: Engineering Portfolio</a>
-      <nav class="nav" aria-label="Primary">
-        <a href="index.html">Home</a>
-        <a href="payload.html">Payload systems</a>
-        <a href="aircraft.html" aria-current="page">Aircraft</a>
-        <a href="vtol.html">Tilt-rotor VTOL</a>
-        <a href="psa.html">PSA UAS</a>
-        <a href="other-projects.html">Other projects</a>
-      </nav>
-    </header>
     <div class="page-head">
       <h1 class="page-title">Airframes I've worked on</h1>
       <p class="page-intro">I've worked hands-on across AAV's fleet: designing mounts and adapters, tearing down and rebuilding Gray Goose, and helping flight test every platform to track down vibration sources. This year I'm leading the design of our next multirotor.</p>
+
+      <nav class="jump" aria-label="On this page">
+        <a href="#next">2026–27 multirotor</a>
+        <a href="#condor">Condor</a>
+        <a href="#graygoose">Gray Goose</a>
+      </nav>
 
       <section id="next" class="feature" aria-labelledby="next-h">
         <div class="split" style="margin-bottom:0">
@@ -63,7 +74,7 @@
   </div>
 </div>
 
-<main class="wrap body">
+<main id="main" class="wrap body">
   <div class="sec-h" style="margin-bottom:clamp(36px,4vw,56px)"><h2 class="h-sec">Previous platforms</h2></div>
 
   <section id="condor" class="block">

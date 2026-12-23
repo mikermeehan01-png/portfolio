@@ -11,23 +11,28 @@
 <link rel="icon" href="img/hokiebird.webp">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Mike Meehan</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><i aria-hidden="true"></i>Menu</button>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="payload.html">Payload systems</a>
+      <a href="aircraft.html">Aircraft</a>
+      <a href="vtol.html">Tilt-rotor VTOL</a>
+      <a href="psa.html">PSA UAS</a>
+      <a href="other-projects.html">Other projects</a>
+    </nav>
+  </div>
+</header>
 
 <div class="blueprint hero-band">
   <div class="flyer" aria-hidden="true"><div class="trail"><i></i><i></i><i></i></div><div class="bob"><img src="img/vtol-flying.webp" alt=""></div></div>
   <div class="wrap">
-    <header class="site-header">
-      <a class="brand" href="index.html">Mike Meehan: Engineering Portfolio</a>
-      <nav class="nav" aria-label="Primary">
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="payload.html">Payload systems</a>
-        <a href="aircraft.html">Aircraft</a>
-        <a href="vtol.html">Tilt-rotor VTOL</a>
-        <a href="psa.html">PSA UAS</a>
-        <a href="other-projects.html">Other projects</a>
-      </nav>
-    </header>
 
     <section class="hero">
       <div class="hero-text">
@@ -52,7 +57,37 @@
 </div>
 
 
-<main class="wrap">
+<main id="main" class="wrap">
+  <section class="section" aria-labelledby="work-h">
+    <h2 id="work-h" class="h-big">What I've worked on</h2>
+
+    <div class="tiles">
+      <a class="tile" href="payload.html" style="flex:3 1 460px">
+        <div class="tile-img sheet" style="--h:420px;padding:18px"><img src="img/cad-beacon-system.jpg" alt="CAD drawing of the beacon payload system with labeled components"></div>
+        <div class="tile-label"><span class="tile-t">Payload systems</span><span class="chip">1st place, C-UASC package drop</span><span class="tile-d">Release hardware and parachute recovery for two competitions.</span></div>
+      </a>
+      <a class="tile" href="aircraft.html" style="flex:2 1 340px">
+        <div class="tile-img" style="--h:420px"><img src="img/graygoose-runway.jpg" alt="Gray Goose quadcopter on a runway with mountains behind"></div>
+        <div class="tile-label"><span class="tile-t">Aircraft</span><span class="tile-d">Leading AAV's next multirotor, after rebuilding Gray Goose and flight testing Condor.</span></div>
+      </a>
+    </div>
+
+    <div class="tiles">
+      <a class="tile" href="vtol.html" style="flex:2 1 420px">
+        <div class="tile-img sheet" style="--h:320px;padding:18px"><img src="img/vtol-render.jpg" alt="CAD render of the tilt-rotor VTOL"></div>
+        <div class="tile-label"><span class="tile-t">Tilt-rotor VTOL</span><span class="tile-d">Senior design for search and rescue. I'm on structures and manufacturing.</span></div>
+      </a>
+      <a class="tile" href="psa.html" style="flex:1 1 260px">
+        <div class="tile-img stat-tile"><b>Cloud seeding</b></div>
+        <div class="tile-label"><span class="tile-t">PSA UAS</span><span class="tile-d">Engineering internship supporting Alto Cirra's UAS program.</span></div>
+      </a>
+      <a class="tile" href="other-projects.html" style="flex:1 1 260px">
+        <div class="tile-img"><img src="img/lathe.jpg" alt="Aluminum part in a manual lathe chuck"></div>
+        <div class="tile-label"><span class="tile-t">Other projects</span><span class="tile-d">CNC and manual lathe work, dirt bikes and a 4Runner.</span></div>
+      </a>
+    </div>
+  </section>
+
   <section class="about" aria-labelledby="about-h">
     <div class="about-photo"><img src="img/headshot.jpg" alt="Mike Meehan" width="400" height="400"></div>
     <div class="about-text">
@@ -62,43 +97,13 @@
     </div>
   </section>
 
-  <div class="sec-h" style="margin-top:clamp(48px,6vw,72px)"><h2 class="h-sec">Toolkit</h2></div>
+  <div class="sec-h" style="margin-top:clamp(44px,5vw,64px)"><h2 class="h-sub" style="margin:0">Toolkit</h2></div>
   <dl class="kit">
     <div><dt>Design</dt><dd>SolidWorks, Fusion 360, Inventor, Siemens NX, OpenVSP</dd></div>
     <div><dt>Analysis</dt><dd>MATLAB, Simulink, aircraft and propulsion sizing</dd></div>
     <div><dt>Flight &amp; embedded</dt><dd>PX4, QGroundControl, C++, Arduino, ESP32</dd></div>
     <div><dt>Manufacturing</dt><dd>FDM and resin printing, CNC, manual lathe, composite layup</dd></div>
   </dl>
-
-  <section class="section" aria-labelledby="work-h">
-    <h2 id="work-h" class="h-big">What I've worked on</h2>
-
-    <div class="tiles">
-      <a class="tile" href="payload.html" style="flex:3 1 460px">
-        <div class="tile-img sheet" style="--h:420px;padding:18px"><img src="img/cad-beacon-system.jpg" alt="CAD drawing of the beacon payload system with labeled components"></div>
-        <div class="tile-label"><span class="tile-t">Payload systems</span><span class="chip">1st place, C-UASC package drop</span></div>
-      </a>
-      <a class="tile" href="aircraft.html" style="flex:2 1 340px">
-        <div class="tile-img" style="--h:420px"><img src="img/graygoose-runway.jpg" alt="Gray Goose quadcopter on a runway with mountains behind"></div>
-        <div class="tile-label"><span class="tile-t">Aircraft</span></div>
-      </a>
-    </div>
-
-    <div class="tiles">
-      <a class="tile" href="vtol.html" style="flex:2 1 420px">
-        <div class="tile-img sheet" style="--h:320px;padding:18px"><img src="img/vtol-render.jpg" alt="CAD render of the tilt-rotor VTOL"></div>
-        <div class="tile-label"><span class="tile-t">Tilt-rotor VTOL</span></div>
-      </a>
-      <a class="tile" href="psa.html" style="flex:1 1 260px">
-        <div class="tile-img stat-tile"><b>Cloud seeding</b><span>Supporting Alto Cirra's UAS program</span></div>
-        <div class="tile-label"><span class="tile-t">PSA UAS</span></div>
-      </a>
-      <a class="tile" href="other-projects.html" style="flex:1 1 260px">
-        <div class="tile-img"><img src="img/lathe.jpg" alt="Aluminum part in a manual lathe chuck"></div>
-        <div class="tile-label"><span class="tile-t">Other projects</span></div>
-      </a>
-    </div>
-  </section>
 
   <section class="log-wrap" aria-labelledby="log-h">
     <h2 id="log-h" class="h-big">Flight log</h2>

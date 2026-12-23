@@ -8,22 +8,27 @@
 <link rel="icon" href="img/hokiebird.webp">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Mike Meehan</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><i aria-hidden="true"></i>Menu</button>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="payload.html">Payload systems</a>
+      <a href="aircraft.html">Aircraft</a>
+      <a href="vtol.html">Tilt-rotor VTOL</a>
+      <a href="psa.html" aria-current="page">PSA UAS</a>
+      <a href="other-projects.html">Other projects</a>
+    </nav>
+  </div>
+</header>
 
 <div class="blueprint">
   <div class="wrap">
-    <header class="site-header">
-      <a class="brand" href="index.html">Mike Meehan: Engineering Portfolio</a>
-      <nav class="nav" aria-label="Primary">
-        <a href="index.html">Home</a>
-        <a href="payload.html">Payload systems</a>
-        <a href="aircraft.html">Aircraft</a>
-        <a href="vtol.html">Tilt-rotor VTOL</a>
-        <a href="psa.html" aria-current="page">PSA UAS</a>
-        <a href="other-projects.html">Other projects</a>
-      </nav>
-    </header>
     <div class="page-head">
       <h1 class="page-title" style="max-width:12em">Cloud seeding UAS support</h1>
       <p class="page-intro">As an engineering intern at PSA UAS, I work alongside Alto Cirra, a cloud seeding company, to help with their UAS program.</p>
@@ -37,7 +42,7 @@
   </div>
 </div>
 
-<main class="wrap body">
+<main id="main" class="wrap body">
   <div class="sec-h" style="margin-bottom:clamp(28px,4vw,40px)"><h2 class="h-sec">What I've worked on</h2></div>
   <ul class="tasks" style="margin-bottom:clamp(56px,7vw,96px)">
     <li>
